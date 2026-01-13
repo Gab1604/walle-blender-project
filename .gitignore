@@ -1,0 +1,10 @@
+# Old blender scenes
+blender/scene_v01.blend
+blender/scene_v02.blend
+blender/scene_v03-moves.blend
+blender/scene_v04-moves.blend
+blender/scene_v05-moves&background.blend
+
+# Assets not tracked
+assets/
+blender/assets/
