@@ -8,3 +8,8 @@ blender/scene_v05-moves&background.blend
 # Assets not tracked
 assets/
 blender/assets/
+
+# Blender backup files
+*.blend1
+*.blend2
+*.blend3
